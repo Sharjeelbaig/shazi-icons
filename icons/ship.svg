@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2C3E50"/><stop offset="100%" stop-color="#1A252F"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E74C3C"/><stop offset="100%" stop-color="#C0392B"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#00000030"/></filter>
+  </defs>
+  <ellipse cx="32" cy="58" rx="26" ry="3" fill="#00000010"/>
+  <g filter="url(#sh)">
+    <path d="M4 42l6-16h44l6 16c-4 8-14 12-28 12S8 50 4 42z" fill="url(#g1)" stroke="#1C2833" stroke-width="1.2"/>
+  </g>
+  <rect x="20" y="14" width="24" height="12" rx="2" fill="url(#g2)" stroke="#A93226" stroke-width="1"/>
+  <rect x="28" y="4" width="2" height="10" fill="#95A5A6"/>
+  <rect x="34" y="4" width="2" height="10" fill="#95A5A6"/>
+  <rect x="30" y="2" width="10" height="4" rx="1" fill="#F1C40F"/>
+  <path d="M8 50c8 4 16 4 24 0s16-4 24 0" fill="none" stroke="#3498DB" stroke-width="2" opacity="0.3"/>
+</svg>

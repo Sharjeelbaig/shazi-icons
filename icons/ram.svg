@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3498DB"/><stop offset="100%" stop-color="#2980B9"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2C3E50"/><stop offset="100%" stop-color="#1A252F"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#00000030"/></filter>
+  </defs>
+  <ellipse cx="32" cy="60" rx="26" ry="2.5" fill="#00000010"/>
+  <g filter="url(#sh)">
+    <rect x="4" y="14" width="56" height="34" rx="3" fill="url(#g1)" stroke="#2471A3" stroke-width="1.2"/>
+  </g>
+  <rect x="8" y="18" width="12" height="20" rx="1" fill="url(#g2)"/>
+  <rect x="22" y="18" width="12" height="20" rx="1" fill="url(#g2)"/>
+  <rect x="36" y="18" width="12" height="20" rx="1" fill="url(#g2)"/>
+  <rect x="50" y="18" width="6" height="20" rx="1" fill="url(#g2)"/>
+  <rect x="12" y="48" width="3" height="6" rx="1" fill="#95A5A6"/>
+  <rect x="20" y="48" width="3" height="6" rx="1" fill="#95A5A6"/>
+  <rect x="28" y="48" width="3" height="6" rx="1" fill="#95A5A6"/>
+  <rect x="36" y="48" width="3" height="6" rx="1" fill="#95A5A6"/>
+  <rect x="44" y="48" width="3" height="6" rx="1" fill="#95A5A6"/>
+  <path d="M18 48h6v4h8v-4h6" fill="none" stroke="url(#g1)" stroke-width="1.5"/>
+</svg>

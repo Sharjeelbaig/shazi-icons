@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E74C3C"/><stop offset="100%" stop-color="#C0392B"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FDFEFE"/><stop offset="100%" stop-color="#D5DBDB"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#00000030"/></filter>
+  </defs>
+  <ellipse cx="32" cy="60" rx="24" ry="2.5" fill="#00000010"/>
+  <g filter="url(#sh)">
+    <rect x="6" y="8" width="52" height="48" rx="5" fill="url(#g2)" stroke="#BDC3C7" stroke-width="1.2"/>
+  </g>
+  <rect x="6" y="8" width="52" height="14" rx="5" fill="url(#g1)"/>
+  <rect x="6" y="17" width="52" height="5" fill="url(#g1)"/>
+  <line x1="20" y1="4" x2="20" y2="14" stroke="#95A5A6" stroke-width="3" stroke-linecap="round"/>
+  <line x1="44" y1="4" x2="44" y2="14" stroke="#95A5A6" stroke-width="3" stroke-linecap="round"/>
+  <text x="32" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#2C3E50">17</text>
+</svg>

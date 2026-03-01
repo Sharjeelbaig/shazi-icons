@@ -1,0 +1,26 @@
+{
+  "name": "shazi-icons",
+  "version": "1.0.0",
+  "description": "An SVG icon pack containing comprehensive navigation, commerce, user, media, and system icons.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./index.js",
+      "import": "./index.js",
+      "types": "./index.d.ts"
+    },
+    "./icons/*": "./icons/*"
+  },
+  "scripts": {
+    "build": "node generate-index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "icon-pack"
+  ],
+  "author": "Shazi",
+  "license": "MIT"
+}

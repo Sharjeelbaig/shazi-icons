@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FDFEFE"/><stop offset="100%" stop-color="#EBF0F0"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5DADE2"/><stop offset="100%" stop-color="#2E86C1"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F0D9B5"/><stop offset="100%" stop-color="#D4A574"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#00000030"/></filter>
+  </defs>
+  <ellipse cx="32" cy="60" rx="22" ry="2.5" fill="#00000010"/>
+  <g filter="url(#sh)">
+    <rect x="14" y="4" width="40" height="54" rx="5" fill="url(#g1)" stroke="#D5DBDB" stroke-width="1"/>
+  </g>
+  <circle cx="34" cy="22" r="8" fill="url(#g3)" stroke="#C8A06A" stroke-width="0.8"/>
+  <path d="M22 44c0-8 5-12 12-12s12 4 12 12" fill="url(#g2)" stroke="#2471A3" stroke-width="0.8"/>
+  <rect x="18" y="48" width="24" height="2" rx="1" fill="#BDC3C7" opacity="0.5"/>
+  <rect x="22" y="52" width="16" height="2" rx="1" fill="#BDC3C7" opacity="0.4"/>
+  <rect x="8" y="14" width="6" height="4" rx="1" fill="#F39C12"/>
+  <rect x="8" y="24" width="6" height="4" rx="1" fill="#3498DB"/>
+  <rect x="8" y="34" width="6" height="4" rx="1" fill="#2ECC71"/>
+  <rect x="8" y="44" width="6" height="4" rx="1" fill="#E74C3C"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FDFEFE"/><stop offset="100%" stop-color="#EBF0F0"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#00000030"/></filter>
+  </defs>
+  <ellipse cx="32" cy="60" rx="22" ry="2.5" fill="#00000010"/>
+  <g filter="url(#sh)">
+    <rect x="8" y="8" width="48" height="48" rx="5" fill="url(#g1)" stroke="#D5DBDB" stroke-width="1"/>
+  </g>
+  <rect x="12" y="12" width="16" height="16" rx="2" fill="#2C3E50"/>
+  <rect x="15" y="15" width="10" height="10" rx="1" fill="white"/>
+  <rect x="18" y="18" width="4" height="4" fill="#2C3E50"/>
+  <rect x="36" y="12" width="16" height="16" rx="2" fill="#2C3E50"/>
+  <rect x="39" y="15" width="10" height="10" rx="1" fill="white"/>
+  <rect x="42" y="18" width="4" height="4" fill="#2C3E50"/>
+  <rect x="12" y="36" width="16" height="16" rx="2" fill="#2C3E50"/>
+  <rect x="15" y="39" width="10" height="10" rx="1" fill="white"/>
+  <rect x="18" y="42" width="4" height="4" fill="#2C3E50"/>
+  <rect x="36" y="36" width="4" height="4" fill="#2C3E50"/>
+  <rect x="44" y="36" width="4" height="4" fill="#2C3E50"/>
+  <rect x="36" y="44" width="4" height="4" fill="#2C3E50"/>
+  <rect x="44" y="44" width="8" height="4" fill="#2C3E50"/>
+  <rect x="48" y="36" width="4" height="4" fill="#2C3E50"/>
+</svg>

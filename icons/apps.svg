@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#A29BFE"/><stop offset="100%" stop-color="#6C5CE7"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FD79A8"/><stop offset="100%" stop-color="#E84393"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#55EFC4"/><stop offset="100%" stop-color="#00B894"/></linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFEAA7"/><stop offset="100%" stop-color="#FDCB6E"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#00000025"/></filter>
+  </defs>
+  <ellipse cx="32" cy="60" rx="22" ry="2.5" fill="#00000010"/>
+  <g filter="url(#sh)">
+    <rect x="6" y="6" width="14" height="14" rx="4" fill="url(#g1)" stroke="#5B4CC4" stroke-width="0.8"/>
+    <rect x="25" y="6" width="14" height="14" rx="4" fill="url(#g2)" stroke="#C73579" stroke-width="0.8"/>
+    <rect x="44" y="6" width="14" height="14" rx="4" fill="url(#g3)" stroke="#009B7D" stroke-width="0.8"/>
+    <rect x="6" y="25" width="14" height="14" rx="4" fill="url(#g4)" stroke="#D4AC0D" stroke-width="0.8"/>
+    <rect x="25" y="25" width="14" height="14" rx="4" fill="url(#g1)" stroke="#5B4CC4" stroke-width="0.8"/>
+    <rect x="44" y="25" width="14" height="14" rx="4" fill="url(#g2)" stroke="#C73579" stroke-width="0.8"/>
+    <rect x="6" y="44" width="14" height="14" rx="4" fill="url(#g3)" stroke="#009B7D" stroke-width="0.8"/>
+    <rect x="25" y="44" width="14" height="14" rx="4" fill="url(#g4)" stroke="#D4AC0D" stroke-width="0.8"/>
+    <rect x="44" y="44" width="14" height="14" rx="4" fill="url(#g1)" stroke="#5B4CC4" stroke-width="0.8"/>
+  </g>
+  <circle cx="13" cy="13" r="3" fill="white" opacity="0.3"/>
+  <circle cx="32" cy="13" r="3" fill="white" opacity="0.3"/>
+  <circle cx="51" cy="13" r="3" fill="white" opacity="0.3"/>
+</svg>

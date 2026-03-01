@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F1C40F"/><stop offset="100%" stop-color="#F39C12"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E74C3C"/><stop offset="100%" stop-color="#C0392B"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#00000030"/></filter>
+  </defs>
+  <ellipse cx="32" cy="60" rx="16" ry="2.5" fill="#00000010"/>
+  <path d="M22 4l-6 24h8" fill="url(#g2)" stroke="#A93226" stroke-width="0.8"/>
+  <path d="M42 4l6 24h-8" fill="url(#g2)" stroke="#A93226" stroke-width="0.8"/>
+  <path d="M22 4h20l-2 20H24L22 4z" fill="url(#g2)" stroke="#A93226" stroke-width="1"/>
+  <g filter="url(#sh)">
+    <circle cx="32" cy="40" r="16" fill="url(#g1)" stroke="#D4AC0D" stroke-width="1.2"/>
+  </g>
+  <circle cx="32" cy="40" r="11" fill="white" opacity="0.15"/>
+  <polygon points="32,32 34,36 38,36 35,39 36,43 32,41 28,43 29,39 26,36 30,36" fill="white" opacity="0.5"/>
+</svg>

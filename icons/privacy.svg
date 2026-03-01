@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5D6D7E"/><stop offset="100%" stop-color="#2C3E50"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#00000030"/></filter>
+  </defs>
+  <ellipse cx="32" cy="60" rx="22" ry="2.5" fill="#00000010"/>
+  <g filter="url(#sh)">
+    <circle cx="32" cy="18" r="12" fill="url(#g1)" stroke="#1C2833" stroke-width="1.2"/>
+  </g>
+  <circle cx="32" cy="18" r="6" fill="white" opacity="0.3"/>
+  <circle cx="32" cy="18" r="3" fill="white"/>
+  <g filter="url(#sh)">
+    <rect x="10" y="34" width="44" height="22" rx="4" fill="url(#g1)" stroke="#1C2833" stroke-width="1.2"/>
+  </g>
+  <rect x="32" y="34" width="22" height="22" rx="4" fill="white" opacity="0.05"/>
+  <circle cx="32" cy="42" r="4" fill="white" opacity="0.4"/>
+  <rect x="30" y="44" width="4" height="6" rx="1" fill="white" opacity="0.4"/>
+</svg>
